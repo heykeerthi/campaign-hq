@@ -1,0 +1,12 @@
+{
+  "name": "campaign-hq",
+  "version": "1.0.0",
+  "description": "The campaign operating system: portfolio view, per-campaign rooms with plan-vs-actual gates and KPI trees, a graded archive with lessons, and a product lens. Strategic discipline enforced by construction - no campaign enters without a north star and targets.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

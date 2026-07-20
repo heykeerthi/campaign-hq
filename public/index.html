@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campaign HQ — the campaign operating system</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230071E3'/><text x='50' y='66' font-size='44' font-weight='bold' text-anchor='middle' fill='white' font-family='-apple-system,Helvetica'>HQ</text></svg>" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="wm">Campaign HQ</span>
+      <span class="tb-meta">Campaign operations</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="hero">
+      <div class="eyebrow">Every campaign on one screen</div>
+      <h1>The campaign<br>operating system.</h1>
+      <p class="sub">Every campaign's health, timeline, and metrics in one place — plus a record of past campaigns, each graded with one lesson worth keeping. No campaign starts without a target to hit.</p>
+    </section>
+
+    <nav class="tabs" aria-label="Views">
+      <button class="tab active" data-view="portfolio">Portfolio</button>
+      <button class="tab" data-view="archive">Past campaigns</button>
+      <button class="tab" data-view="lens">By product</button>
+      <button class="tab new" id="newBtn">＋ New campaign</button>
+    </nav>
+
+    <section id="view"></section>
+
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>Campaign HQ</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
